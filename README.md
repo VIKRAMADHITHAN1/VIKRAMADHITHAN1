@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Vikram Adhithan
 
-### 🚀 Frontend Developer | Python Programmer | Computer Science Engineering Student
+### 🚀 Full stack Developer | Python Programmer | Computer Science Engineering Student
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Frontend+Developer;Python+Programmer;Cloud+Computing+Learner;Open+Source+Enthusiast;Always+Learning+New+Technologies" />
 
